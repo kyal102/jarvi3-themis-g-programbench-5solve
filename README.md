@@ -21,9 +21,9 @@ This is a public reproducibility artifact for `Jarvi3: Themis-G`, using the DTL/
 
 Cost basis: external API billing only. These runs used the local JARVI3 endpoint at `http://127.0.0.1:8000/api/chat`, so no paid external API tokens were purchased.
 
-- External API token cost: `$0.000000000000/token`
-- External API prompt token cost: `$0.000000000000/token`
-- External API completion token cost: `$0.000000000000/token`
+- External API token cost: `$0.000/token`
+- External API prompt token cost: `$0.000/token`
+- External API completion token cost: `$0.000/token`
 - Total external API bill: `$0.00`
 - Total local model calls across the three solved instances: `18`
 - Local hardware/electricity cost: not measured by ProgramBench
@@ -67,5 +67,6 @@ Integrity scan command:
 $env:PYTHONPATH=(Resolve-Path .)
 .\.venv-swebench\Scripts\python.exe -m benchmarks.programbench_integrity_scan --reports docs\public_benchmark\programbench_3solve_cleanroom_v1\20260703_dtl-supermath-3solve-cleanroom-v1 --json docs\public_benchmark\programbench_3solve_cleanroom_v1\20260703_dtl-supermath-3solve-cleanroom-v1\programbench_3solve_integrity_recheck.json --show-clean
 ```
+
 
 
