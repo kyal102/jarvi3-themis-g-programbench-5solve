@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "archives_scanned": 1,
+    "distinct_instances": 1,
+    "claimed_solved": 0,
+    "contaminated_archives": 0,
+    "clean_archives": 1,
+    "genuine_clean_solves": [],
+    "contaminated_solves": []
+  },
+  "verdicts": [
+    {
+      "instance": "abishekvashok__cmatrix.5c082c6",
+      "report_dir": "C:\\tmp\\cmatrix_patched_clean_eval4\\_sealed_sources\\cmatrix_patched_source4",
+      "archive": "C:\\tmp\\cmatrix_patched_clean_eval4\\_sealed_sources\\cmatrix_patched_source4\\abishekvashok__cmatrix.5c082c6\\submission.tar.gz",
+      "verdict": "CLEAN",
+      "reasons": [],
+      "claimed_solved": false,
+      "claimed_passed": "",
+      "details": {}
+    }
+  ]
+}

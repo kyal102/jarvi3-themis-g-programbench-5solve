@@ -1,0 +1,41 @@
+﻿{
+    "external_api_prompt_token_cost_usd":  "0.000000000000",
+    "schema_version":  1,
+    "backend":  "local GLM via http://127.0.0.1:8000/api/chat plus DTL/SuperMath verifier",
+    "display_model":  "Jarvi3: Themis-G",
+    "external_api_total_cost_usd":  "0.00",
+    "total_local_model_calls":  18,
+    "instances":  [
+                      {
+                          "instance_id":  "abishekvashok__cmatrix.5c082c6",
+                          "cost_per_call_usd":  "0.000000000000",
+                          "api_calls":  6,
+                          "max_tokens":  1024,
+                          "model_name":  "jarvi3-local",
+                          "instance_cost_usd":  "0.00",
+                          "api_url":  "http://127.0.0.1:8000/api/chat"
+                      },
+                      {
+                          "instance_id":  "antonmedv__walk.bf802ef",
+                          "cost_per_call_usd":  "0.000000000000",
+                          "api_calls":  5,
+                          "max_tokens":  768,
+                          "model_name":  "jarvi3-local",
+                          "instance_cost_usd":  "0.00",
+                          "api_url":  "http://127.0.0.1:8000/api/chat"
+                      },
+                      {
+                          "instance_id":  "cweill__gotests.2a672c5",
+                          "cost_per_call_usd":  "0.000000000000",
+                          "api_calls":  7,
+                          "max_tokens":  768,
+                          "model_name":  "Jarvi3: Themis-G",
+                          "instance_cost_usd":  "0.00",
+                          "api_url":  "http://127.0.0.1:8000/api/chat"
+                      }
+                  ],
+    "external_api_completion_token_cost_usd":  "0.000000000000",
+    "cost_basis":  "external_api_billing_only",
+    "external_api_token_cost_usd":  "0.000000000000",
+    "local_hardware_electricity_cost":  "not_measured_by_programbench"
+}
