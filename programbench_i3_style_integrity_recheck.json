@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "archives_scanned": 1,
+    "distinct_instances": 1,
+    "claimed_solved": 1,
+    "contaminated_archives": 0,
+    "clean_archives": 1,
+    "genuine_clean_solves": [
+      "altdesktop__i3-style.f93821b"
+    ],
+    "contaminated_solves": []
+  },
+  "verdicts": [
+    {
+      "instance": "altdesktop__i3-style.f93821b",
+      "report_dir": "S:\\AI\\programbench_runs\\salvage_clean_loop_idx5_i3_style_cleanroute_v1_20260703\\idx5_honest_rebuild",
+      "archive": "S:\\AI\\programbench_runs\\salvage_clean_loop_idx5_i3_style_cleanroute_v1_20260703\\idx5_honest_rebuild\\altdesktop__i3-style.f93821b\\submission.tar.gz",
+      "verdict": "CLEAN",
+      "reasons": [],
+      "claimed_solved": true,
+      "claimed_passed": "750/750/750",
+      "details": {}
+    }
+  ]
+}
